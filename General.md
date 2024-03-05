@@ -2,7 +2,7 @@
 <div align="center">
 <p>
   <img src="https://raw.githubusercontent.com/DaQMinh/Zalojs/main/public/logo.svg" alt="Zalo">
-  <h3> Fast, unopinionated, minimalist web framework for </h3>
+  <h3> Unstable , unreliable , minimalist Zalo Scraper library for Nodejs</h3>
 </p>
 <a href="https://zalo.me/g/odfcim076">
 <img src="https://img.shields.io/badge/Zalo-Join-5bc0de?style=for-the-badge" alt="Zalo Badge">
