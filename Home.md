@@ -29,7 +29,7 @@ ZaloJS is a powerful high-level scraping API designed for accessing data from Za
   npm i zalojs@latest
   ```
 ### Example Use
-```
+```js
 const { init } = require('zalojs');
 const config = require('./config.json');
 const Client = require('zalojs').default;
