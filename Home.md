@@ -48,7 +48,7 @@ const prefix = '!';
   const client = new Client(page);
 
   client.on('message', async (message) => {
-    console.log(message)
+
     if (!message.content.startsWith(prefix)) return;
     const args = message.content.slice(prefix.length).trim().split(/ +/);
     const commandName = args.shift().toLowerCase();
@@ -64,7 +64,7 @@ const prefix = '!';
   });
 
   client.once('ready', () => {
-    console.log('Bot is ready!');
+    console.log(`Bot is ready! ${client.user.name}`);
   });
 })();
 ```
