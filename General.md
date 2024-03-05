@@ -19,7 +19,6 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 ZaloJS is a powerful high-level scraping API designed for accessing data from Zalo, a popular messaging platform in Vietnam. This versatile tool provides developers with the means to extract various types of data from Zalo, enabling them to build applications, gather insights, and automate tasks effectively.
-
 <!-- GETTING STARTED -->
 ### Use Cases
 - Chatbot Development: Develop chatbots capable of interacting with Zalo users, responding to messages, providing information, and executing tasks.
