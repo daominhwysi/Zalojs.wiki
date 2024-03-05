@@ -28,4 +28,43 @@ ZaloJS is a powerful high-level scraping API designed for accessing data from Za
   ```sh
   npm i zalojs@latest
   ```
+### Example Use
+```
+const { init } = require('zalojs');
+const config = require('./config.json');
+const Client = require('zalojs').default;
+const fs = require('fs');
+const path = require('path');
 
+const prefix = '!';
+
+(async () => {
+  const { browser, page } = await init({
+    groupName: config.gname,
+    groupSelector: config.gselector,
+    headless: config.headless,
+  });
+
+  const client = new Client(page);
+
+  client.on('message', async (message) => {
+    console.log(message)
+    if (!message.content.startsWith(prefix)) return;
+    const args = message.content.slice(prefix.length).trim().split(/ +/);
+    const commandName = args.shift().toLowerCase();
+
+    try {
+    if (command === 'ping') {
+      await client.send({ message :'!Pong' });
+    }
+    } catch (error) {
+      console.log(error);
+      await client.send({ message :'There was an error executing the command.' });
+    }
+  });
+
+  client.once('ready', () => {
+    console.log('Bot is ready!');
+  });
+})();
+```
