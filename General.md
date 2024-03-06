@@ -2,7 +2,8 @@
 <div align="center">
 <p>
   <img src="https://raw.githubusercontent.com/DaQMinh/Zalojs/main/public/logo.svg" alt="Zalo">
-  <h3> Unstable , unreliable , minimalist Zalo Scraper library for Nodejs</h3>
+  <h4> Unstable , unreliable , minimalist 
+  <br/>Zalo Scraper library for Nodejs</h4>
 </p>
 
 </div>
