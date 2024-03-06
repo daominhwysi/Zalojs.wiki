@@ -103,7 +103,7 @@ const commandFiles = fs
 // ... (rest of your code)
 ```
 Handling :
-```
+```js
 client.on("message", (message) => {
   if (!message.content) return;
   if (!message.content.startsWith(prefix)) return;
