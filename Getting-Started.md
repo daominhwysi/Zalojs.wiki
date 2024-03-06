@@ -8,19 +8,19 @@
 
 1. **Create Project:**
 
-   ```md
+   ```sh
    mkdir myDir && cd myDir
    ```
 
 2. **Initialize `package.json`:**
 
-   ```md
+   ```sh
    npm init -y
    ```
 
 3. **Install your library:**
 
-   ```md
+   ```sh
    npm install zalojs
    ```
 ### Basic Usage
