@@ -80,4 +80,41 @@ const prefix = "!";
 ```
 **Running your application**
 <br/>
-Open your terminal and run node index.js to start the process. Upon running the program, a server will automatically start at http://localhost:3000/. Next, use your mobile device to scan the QR code displayed using the Zalo app
+Open your terminal and run node index.js to start the process. Upon running the program, a server will automatically start at http://localhost:3000/. Next, use your mobile device to scan the QR code displayed there using the Mobile Zalo Application.
+### Command handling
+Unless your bot project is small, it's not a very good idea to have a single file with a giant if/else if chain for commands. If you want to implement features into your bot and make your development process a lot less painful, you'll want to implement a command handler. Let's get started on that!
+**Loading command files**
+Now that your command files have been created, your bot needs to load these files on startup.
+
+In your index.js file, make these additions to the base template:
+```js
+const { init } = require('zalojs');
+const config = require('./config.json');
+const Client = require('zalojs').default;
+const fs = require('fs');
+const path = require('path');
+```
+Next, using the modules imported above, dynamically retrieve your command files with a few more additions to the index.js file:
+```
+  const commandFiles = fs.readdirSync(path.join(__dirname, 'commands')).filter(file => file.endsWith('.js'));
+
+  client.on('message', (message) => {
+    if(!(message.content)) return; 
+    if (!message.content.startsWith(prefix)) return;
+    const args = message.content.slice(prefix.length).trim().split(/ +/);
+    const commandName = args.shift().toLowerCase();
+
+    const commandFile = commandFiles.find(file => file.split('.').shift() === commandName);
+    if (!commandFile) return;
+
+    const command = require(path.join(__dirname, 'commands', commandFile));
+    try {
+      command(message, client, args);
+
+    } catch (error) {
+      console.log(error);
+      client.send({ message :'There was an error executing the command.' });
+    }
+  });
+})();
+```
