@@ -45,8 +45,8 @@ https://github.com/DaQMinh/Zalojs/assets/114815151/96438cf2-7f42-4778-b832-bf66d
 
 Remember, the example configuration is for illustrative purposes only and should be replaced with your specific information.
 **Creating the main file**
+<br/>
 Open your code editor and create a new file. We suggest that you save the file as index.js, but you may name it whatever you wish.
-
 Here's the base code to get you started:
 ```js
 //index.js
@@ -79,4 +79,5 @@ const prefix = "!";
 })();
 ```
 **Running your application**
+<br/>
 Open your terminal and run node index.js to start the process. Upon running the program, a server will automatically start at http://localhost:3000/. Next, use your mobile device to scan the QR code displayed using the Zalo app
