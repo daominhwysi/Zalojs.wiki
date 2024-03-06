@@ -95,7 +95,7 @@ const fs = require('fs');
 const path = require('path');
 ```
 Next, using the modules imported above, dynamically retrieve your command files with a few more additions to the index.js file:
-```
+```js
   const commandFiles = fs.readdirSync(path.join(__dirname, 'commands')).filter(file => file.endsWith('.js'));
 
   client.on('message', (message) => {
@@ -116,5 +116,4 @@ Next, using the modules imported above, dynamically retrieve your command files 
       client.send({ message :'There was an error executing the command.' });
     }
   });
-})();
 ```
