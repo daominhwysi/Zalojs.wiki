@@ -44,8 +44,12 @@ npm install zalojs
 https://github.com/DaQMinh/Zalojs/assets/114815151/96438cf2-7f42-4778-b832-bf66d99d8fd8
 
 Remember, the example configuration is for illustrative purposes only and should be replaced with your specific information.
-**Creating the main file :**
+**Creating the main file**
+Open your code editor and create a new file. We suggest that you save the file as index.js, but you may name it whatever you wish.
+
+Here's the base code to get you started:
 ```js
+//index.js
 const { init } = require("zalojs");
 const config = require("./config.json");
 const Client = require("zalojs").default;
@@ -74,3 +78,5 @@ const prefix = "!";
   });
 })();
 ```
+**Running your application**
+Open your terminal and run node index.js to start the process. Upon running the program, a server will automatically start at http://localhost:3000/. Next, use your mobile device to scan the QR code displayed using the Zalo app
