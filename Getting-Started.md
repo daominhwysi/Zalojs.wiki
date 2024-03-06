@@ -26,7 +26,7 @@ Here's a summary:
    npm install zalojs
    ```
 
-**Basic Usage:**
+### Basic Usage
 
 1. Create a configuration file (`config.json`) with the following structure:
 
