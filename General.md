@@ -16,11 +16,13 @@ ZaloJS is a powerful high-level scraping API designed for accessing data from Za
 - Chatbot Development: Develop chatbots capable of interacting with Zalo users, responding to messages, providing information, and executing tasks.
 
 - Automated Workflows: Streamline repetitive tasks by automating actions within the Zalo client, such as sending notifications or gathering data.
-### Use Cases
-  ```sh
-  npm i zalojs@latest
-  ```
+
+
 ### Example Use
+```sh
+  npm i zalojs@latest
+```
+
 ```js
 const { init } = require('zalojs');
 const config = require('./config.json');
