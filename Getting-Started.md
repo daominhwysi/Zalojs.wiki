@@ -1,6 +1,4 @@
-I understand the provided information about installation and basic usage of Zalojs library.
-
-Here's a summary:
+### Installation
 
 **Prerequisites:**
 
