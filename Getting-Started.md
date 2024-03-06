@@ -104,7 +104,7 @@ const commandFiles = fs
 ```
 Handling :
 ```js
-client.on("message", (message) => {
+client.on("message", async (message) => {
   if (!message.content) return;
   if (!message.content.startsWith(prefix)) return;
   const args = message.content.slice(prefix.length).trim().split(/ +/);
@@ -117,17 +117,17 @@ client.on("message", (message) => {
 
   const command = require(path.join(__dirname, "commands", commandFile));
   try {
-    command(message, client, args);
+    await command(message, client, args);
   } catch (error) {
     console.log(error);
-    client.send({ message: "There was an error executing the command." });
+    await client.send({ message: "There was an error executing the command." });
   }
 });
 
 ```
 Example Command File (commands/ping.js):
 ```js
-module.exports = (message, client, args ) => {
-    client.send({message : 'Pong!'});
+module.exports = async (message, client) => {
+    await client.send({message : 'Pong!'});
 };
 ```
