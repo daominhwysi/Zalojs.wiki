@@ -23,5 +23,3 @@
    ```md
    npm install zalojs
    ```
-
-**Note:** Replace `zalojs` with your chosen library name.
