@@ -51,7 +51,7 @@
 
 Remember, the example configuration is for illustrative purposes only and should be replaced with your specific information.
 **Creating the main file :**
-```
+```js
 const { init } = require("zalojs");
 const config = require("./config.json");
 const Client = require("zalojs").default;
