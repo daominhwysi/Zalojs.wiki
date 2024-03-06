@@ -2,7 +2,7 @@
 ### Installation
 **Prerequisites:**
 
-* Node.js ([https://nodejs.org/en/download](https://nodejs.org/en/download))
+Assuming you’ve already installed [Node.js](https://nodejs.org/), create a directory to hold your application, and make that your working directory.
 
 **Steps:**
 
