@@ -25,7 +25,7 @@
    ```
 ### Basic Usage
 **Config File**
-```
+```json
 {
   "gselector": "your-group/user-selector",
   "gname": "your-group/user-name",
