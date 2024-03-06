@@ -9,7 +9,7 @@
 1. **Create Project:**
 
    ```md
-   mkdir zalojs-library && cd zalojs-library
+   mkdir myDir && cd myDir
    ```
 
 2. **Initialize `package.json`:**
@@ -21,7 +21,7 @@
 3. **Install your library:**
 
    ```md
-   npm install zalojs-library
+   npm install zalojs
    ```
 
-**Note:** Replace `zalojs-library` with your chosen library name.
+**Note:** Replace `zalojs` with your chosen library name.
