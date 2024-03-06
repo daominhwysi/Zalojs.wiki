@@ -37,5 +37,7 @@
 }
 ```
 
-https://github.com/DaQMinh/Zalojs/assets/114815151/7f87a078-473c-4c51-8b98-1405f8fd309d
+
+https://github.com/DaQMinh/Zalojs/assets/114815151/97513989-cb13-460c-bfa0-b19de2eb0e89
+
 
