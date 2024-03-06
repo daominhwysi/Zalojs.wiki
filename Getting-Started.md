@@ -31,9 +31,13 @@
 **Config File**
 ```json
 {
-  "gselector": "your-group/user-selector",
+  "gselector"
+
+
+
+: "your-group/user-selector",
   "gname": "your-group/user-name",
   "headless" : true
 }
 ```
-Uploading a1e6b5f1-9566-4c29-a461-00f2108fef11.mp4…
+https://github.com/DaQMinh/Zalojs/assets/114815151/947fcb2d-71fd-42db-a745-db74f866ecbb
