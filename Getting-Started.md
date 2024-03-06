@@ -1,27 +1,27 @@
-### Installation
+## Installation for ZaloJS Library
 
-Assuming you have already installed [Node.js](https://nodejs.org/), create a directory to hold your library and make that your working directory.
+**Prerequisites:**
 
-```bash
-$ mkdir mylibrary
-$ cd mylibrary
-```
+- Node.js ([https://nodejs.org/en](https://nodejs.org/en))
 
-Use the `npm init` command to create a `package.json` file for your library. For more information on how `package.json` works, see [Specifics of npm’s package.json handling](https://docs.npmjs.com/files/package.json).
+**Steps:**
 
-```bash
-$ npm init
-```
+1. **Create Project:**
 
-This command prompts you for a number of things, such as the name and version of your library. For now, you can simply hit ENTER to accept the defaults for most of them, with the following exception:
+   ```md
+   mkdir zalojs-library && cd zalojs-library
+   ```
 
-- entry point: (index.js)
-  Enter `main.js`, or whatever you want the name of the main file to be. If you want it to be `index.js`, hit ENTER to accept the suggested default file name.
+2. **Initialize `package.json`:**
 
-Now install your library and save it in the dependencies list. For example:
+   ```md
+   npm init -y
+   ```
 
-```bash
-$ npm install mylibrary
-```
+3. **Install your library:**
 
-These steps will install and set up your library for usage within a Node.js project.
+   ```md
+   npm install zalojs-library
+   ```
+
+**Note:** Replace `zalojs-library` with your chosen library name.
