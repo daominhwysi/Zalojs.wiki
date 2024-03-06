@@ -32,4 +32,3 @@
   "headless" : true
 }
 ```
-https://github.com/DaQMinh/Zalojs/assets/114815151/b1a581e3-31ae-475d-b9a7-a55c4f6575a8
