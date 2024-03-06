@@ -44,7 +44,6 @@ Here's a summary:
 
 
 2. For reference, an example configuration is provided:
-https://github.com/DaQMinh/Zalojs/assets/114815151/b7bd7f92-b459-4f3d-b2fe-70cfa6882415
    ```json
    {
        "groupid": "5701541405487732670",
@@ -52,5 +51,8 @@ https://github.com/DaQMinh/Zalojs/assets/114815151/b7bd7f92-b459-4f3d-b2fe-70cfa
        "headless": true
    }
    ```
+
+https://github.com/DaQMinh/Zalojs/assets/114815151/d211e403-168d-41b7-a8ce-19fd60288a4d
+
 
 Remember, the example configuration is for illustrative purposes only and should be replaced with your specific information. 
