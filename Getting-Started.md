@@ -40,8 +40,11 @@ Here's a summary:
 
    Replace placeholders with your actual group ID, group name, and set `headless` to `true` for headless mode.
 
+
+
+
 2. For reference, an example configuration is provided:
-https://github.com/DaQMinh/Zalojs/assets/114815151/97513989-cb13-460c-bfa0-b19de2eb0e89
+https://github.com/DaQMinh/Zalojs/assets/114815151/b7bd7f92-b459-4f3d-b2fe-70cfa6882415
    ```json
    {
        "groupid": "5701541405487732670",
