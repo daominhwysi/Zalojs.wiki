@@ -121,3 +121,9 @@ client.on("message", (message) => {
 });
 
 ```
+```
+//commands/ping.js
+module.exports = (message, client) => {
+    client.send({message : 'Pong!'});
+  };
+```
