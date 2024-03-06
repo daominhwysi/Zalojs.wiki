@@ -4,25 +4,17 @@
 
 Assuming you’ve already installed [Node.js](https://nodejs.org/), create a directory to hold your application, and make that your working directory.
 
-**Steps:**
-
-1. **Create Project:**
-
-   ```bash
-   mkdir myDir && cd myDir
-   ```
-
-2. **Initialize `package.json`:**
-
-   ```bash
-   npm init -y
-   ```
-
-3. **Install Zalojs library:**
-
-   ```bash
-   npm install zalojs
-   ```
+```bash
+$ mkdir myApp && cd myApp 
+```
+Use the npm init command to create a package.json file for your application. For more information on how package.json works, see [Specifics of npm’s package.json handling](https://docs.npmjs.com/files/package.json).
+```bash
+$ npm init -y
+```
+Now install Zalojs in the myApp directory and save it in the dependencies list. For example:
+```bash
+npm install zalojs
+```
 
 ### Basic Usage
 **Configuration files :**
@@ -48,6 +40,8 @@ Assuming you’ve already installed [Node.js](https://nodejs.org/), create a dir
        "headless": true
    }
    ```
+
+https://github.com/DaQMinh/Zalojs/assets/114815151/96438cf2-7f42-4778-b832-bf66d99d8fd8
 
 Remember, the example configuration is for illustrative purposes only and should be replaced with your specific information.
 **Creating the main file :**
