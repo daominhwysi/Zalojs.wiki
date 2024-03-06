@@ -95,11 +95,15 @@ const fs = require('fs');
 const path = require('path');
 ```
 Next, using the modules imported above, dynamically retrieve your command files with a few more additions to the index.js file:
+Loading Commands:
 ```js
 const commandFiles = fs
   .readdirSync(path.join(__dirname, "commands"))
   .filter((file) => file.endsWith(".js"));
-
+// ... (rest of your code)
+```
+Handling :
+```
 client.on("message", (message) => {
   if (!message.content) return;
   if (!message.content.startsWith(prefix)) return;
@@ -121,8 +125,8 @@ client.on("message", (message) => {
 });
 
 ```
+Example Command File (commands/ping.js):
 ```js
-//commands/ping.js
 module.exports = (message, client) => {
     client.send({message : 'Pong!'});
 };
