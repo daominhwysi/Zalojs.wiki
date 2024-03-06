@@ -1,4 +1,4 @@
-## Installation for ZaloJS Library
+## Installation
 
 **Prerequisites:**
 
@@ -23,3 +23,12 @@
    ```md
    npm install zalojs
    ```
+### Basic Usage
+**Config File**
+```
+{
+  "gselector": "your-group/user-selector",
+  "gname": "your-group/user-name",
+  "headless" : true
+}
+```
