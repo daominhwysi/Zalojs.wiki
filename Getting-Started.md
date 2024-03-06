@@ -96,24 +96,28 @@ const path = require('path');
 ```
 Next, using the modules imported above, dynamically retrieve your command files with a few more additions to the index.js file:
 ```js
-  const commandFiles = fs.readdirSync(path.join(__dirname, 'commands')).filter(file => file.endsWith('.js'));
+const commandFiles = fs
+  .readdirSync(path.join(__dirname, "commands"))
+  .filter((file) => file.endsWith(".js"));
 
-  client.on('message', (message) => {
-    if(!(message.content)) return; 
-    if (!message.content.startsWith(prefix)) return;
-    const args = message.content.slice(prefix.length).trim().split(/ +/);
-    const commandName = args.shift().toLowerCase();
+client.on("message", (message) => {
+  if (!message.content) return;
+  if (!message.content.startsWith(prefix)) return;
+  const args = message.content.slice(prefix.length).trim().split(/ +/);
+  const commandName = args.shift().toLowerCase();
 
-    const commandFile = commandFiles.find(file => file.split('.').shift() === commandName);
-    if (!commandFile) return;
+  const commandFile = commandFiles.find(
+    (file) => file.split(".").shift() === commandName,
+  );
+  if (!commandFile) return;
 
-    const command = require(path.join(__dirname, 'commands', commandFile));
-    try {
-      command(message, client, args);
+  const command = require(path.join(__dirname, "commands", commandFile));
+  try {
+    command(message, client, args);
+  } catch (error) {
+    console.log(error);
+    client.send({ message: "There was an error executing the command." });
+  }
+});
 
-    } catch (error) {
-      console.log(error);
-      client.send({ message :'There was an error executing the command.' });
-    }
-  });
 ```
