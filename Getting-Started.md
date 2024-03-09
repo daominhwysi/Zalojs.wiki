@@ -130,7 +130,7 @@ Handling :
 ```
 Example Command File (commands/ping.js):
 ```js
-module.exports = async (message, client) => {
+module.exports = async (message, client , args) => {
     await client.send({message : 'Pong!'});
 };
 ```
