@@ -20,7 +20,7 @@ ZaloJS is a powerful high-level scraping API designed for accessing data from Za
 
 ### Example Use
 ```sh
-  npm i zalojs@latest
+# npm i zalojs@latest
 ```
 
 ```js
