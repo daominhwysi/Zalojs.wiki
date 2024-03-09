@@ -27,8 +27,6 @@ $ npm i zalojs@latest
 const { init } = require("zalojs");
 const config = require("./config.json");
 const Client = require("zalojs").default;
-const fs = require("fs");
-const path = require("path");
 
 const prefix = "!";
 
