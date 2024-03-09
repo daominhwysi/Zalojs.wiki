@@ -13,7 +13,7 @@ $ npm init -y
 ```
 Now install Zalojs in the myApp directory and save it in the dependencies list. For example:
 ```bash
-npm install zalojs
+$ npm install zalojs
 ```
 
 ### Basic Usage
@@ -50,33 +50,35 @@ Open your code editor and create a new file. We suggest that you save the file a
 Here's the base code to get you started:
 ```js
 //index.js
-const { init } = require("zalojs");
-const config = require("./config.json");
-const Client = require("zalojs").default;
-const fs = require("fs");
-const path = require("path");
+const { init } = require('zalojs');
+const config = require('./config.json');
+const Client = require('zalojs').default;
 
-const prefix = "!";
+const prefix = '!';
 
 (async () => {
   const { browser, page } = await init({
     groupName: config.gname,
-    groupSelector: config.gselector,
+    groupID: config.gID,
     headless: config.headless,
   });
 
   const client = new Client(page);
+  const commandFiles = fs.readdirSync(path.join(__dirname, 'commands')).filter(file => file.endsWith('.js'));
 
-  client.on("message", async (message) => {
-    if (message === "!ping") {
-      client.send({ message: `!Pong` });
-    }
+  client.on("message", (message) => {
+    message.forEach( async (element) => {
+          if (element.content === "!ping") {
+             client.send({ message: `!Pong` });
+          }
+    });
   });
 
-  client.once("ready", () => {
+  client.once('ready', () => {
     console.log(`Bot is ready! ${client.user.name}`);
   });
 })();
+
 ```
 **Running your application**
 <br/>
@@ -95,7 +97,8 @@ const fs = require('fs');
 const path = require('path');
 ```
 Next, using the modules imported above, dynamically retrieve your command files with a few more additions to the index.js file:
-Loading Commands:
+Loadi
+ng Commands:
 ```js
 const commandFiles = fs
   .readdirSync(path.join(__dirname, "commands"))
@@ -104,25 +107,25 @@ const commandFiles = fs
 ```
 Handling :
 ```js
-client.on("message", async (message) => {
-  if (!message.content) return;
-  if (!message.content.startsWith(prefix)) return;
-  const args = message.content.slice(prefix.length).trim().split(/ +/);
-  const commandName = args.shift().toLowerCase();
-
-  const commandFile = commandFiles.find(
-    (file) => file.split(".").shift() === commandName,
-  );
-  if (!commandFile) return;
-
-  const command = require(path.join(__dirname, "commands", commandFile));
-  try {
-    await command(message, client, args);
-  } catch (error) {
-    console.log(error);
-    await client.send({ message: "There was an error executing the command." });
-  }
-});
+  client.on("message", (message) => {
+    message.forEach( async (element) => {
+          if (!element.content) return;
+          if (!element.content.startsWith(prefix)) return;
+          const args = element.content.slice(prefix.length).trim().split(/ +/);
+          const commandName = args.shift().toLowerCase();
+          const commandFile = commandFiles.find(
+            (file) => file.split(".").shift() === commandName,
+          );
+          if (!commandFile) return;
+          const command = require(path.join(__dirname, "commands", commandFile));
+          try {
+            await command(element, client, args);
+          } catch (error) {
+            console.log(error);
+            await client.send({ message: "There was an error executing the command." });
+          }
+    });
+  });
 
 ```
 Example Command File (commands/ping.js):
