@@ -24,8 +24,7 @@ $ npm install zalojs
    ```json
    {
        "groupid": "your-group/user-id",
-       "groupname": "your-group/user-name",
-       "headless": true
+       "groupname": "your-group/user-name"
    }
    ```
 
@@ -35,9 +34,8 @@ $ npm install zalojs
 
    ```json
    {
-       "groupid": "5701541405487732670",
-       "groupname": "Testing",
-       "headless": true
+       "groupid": "g5701541405487732670",
+       "groupname": "Testing"
    }
    ```
 
@@ -60,7 +58,7 @@ const prefix = '!';
   const { browser, page } = await init({
     groupName: config.gname,
     groupID: config.gID,
-    headless: config.headless,
+    headless: true
   });
 
   const client = new Client(page);
